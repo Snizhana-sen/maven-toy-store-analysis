@@ -14,6 +14,14 @@ The goal was to evaluate business performance, identify key trends and potential
 - **DBeaver** — database client used to connect to PostgreSQL, write and execute SQL queries, and explore query results.
 - **Tableau** — data visualization tool used to create interactive dashboards.
 
+## Interactive Dashboards
+
+Explore the interactive dashboards on Tableau Public:
+
+1. [Sales & Product Performance](https://public.tableau.com/app/profile/snizhana.sen/viz/MavenToyStoreE-commerceDataAnalysis/SALESPRODUCTPERFORMANCE?publish=yes)
+2. [Customer Analysis & Refunds](https://public.tableau.com/app/profile/snizhana.sen/viz/MavenToyStoreE-commerceDataAnalysis/CustomerAnalysisRefunds)
+3. [Website Traffic & Conversion](https://public.tableau.com/app/profile/snizhana.sen/viz/MavenToyStoreE-commerceDataAnalysis/WebsiteTrafficConversion?publish=yes)
+
 ## Project Objectives
 
 - Evaluate sales performance and product profitability.
