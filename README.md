@@ -8,6 +8,14 @@ The goal was to evaluate business performance, identify key trends and potential
 
 **Analysis period:** March 2012 – March 2015
 
+## Data Source
+
+The data used in this project comes from the publicly available **[Toy Store E-Commerce Database](https://mavenanalytics.io/data-playground)** provided by Maven Analytics.
+
+The dataset is licensed under **Public Domain** and is intended for learning and analytical projects. It contains information about orders, products, refunds, website sessions, and pageviews.
+
+The data is used for educational and analytical purposes only.
+
 ## Tools & Technologies
 
 - **PostgreSQL** — relational database management system used to store, query, and analyze the dataset.
@@ -197,16 +205,14 @@ The main areas for further improvement are product portfolio diversification, cu
 
 ```text
 maven-toy-store-analysis/
-│
 ├── Dashboard/
 │   ├── README.md
-│   ├── customer_analysis_refunds.png
 │   ├── sales_product_performance.png
+│   ├── customer_analysis_refunds.png
 │   └── website_traffic_conversion.png
-│
 ├── SQL/
 │   ├── business_analysis.sql
 │   └── data_quality_checks.sql
-│
-└── README.md
+├── README.md
+└── README_uk.md
 ```
